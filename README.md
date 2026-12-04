@@ -67,6 +67,22 @@
 <!--WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-->
 <tr>
   <td valign="middle">
+    <a href="https://github.com/istio/istio"><img src="https://readme-stars-live.picturesque-hare.workers.dev/repo/istio/istio.svg?v=6" alt="GitHub stars" height="48"></a>
+  </td>
+  <td>
+    <b><a href="https://github.com/istio/istio/security/advisories/GHSA-7vw6-2xxx-fch6">GHSA-7vw6-2xxx-fch6</a></b>
+  </td>
+  <td align="center" valign="middle">
+    <img src="https://readme-stars-live.picturesque-hare.workers.dev/cvss/7.7.svg" alt="CVSS 7.7">
+  </td>
+  <td align="center" valign="middle">
+    <img src="https://readme-stars-live.picturesque-hare.workers.dev/status/awaiting-cve.svg" alt="Awaiting CVE">
+  </td>
+  <td>JWKS Memory Exhaustion</td>
+</tr>
+<!--WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-->
+<tr>
+  <td valign="middle">
     <a href="https://github.com/router-for-me/CLIProxyAPI"><img src="https://readme-stars-live.picturesque-hare.workers.dev/repo/router-for-me/CLIProxyAPI.svg?v=6" alt="GitHub stars" height="48"></a>
   </td>
   <td>
