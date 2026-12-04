@@ -37,7 +37,8 @@
   </td>
   <td>
       <b><a href="https://nvd.nist.gov/vuln/detail/cve-2026-100693">CVE-2026-100693</a></b>
-      <sub><br><a href="https://github.com/gohugoio/hugo/security/advisories/GHSA-pmrv-x7gp-2rjw">GHSA-pmrv-x7gp-2rjw</a></br></sub>
+      <sub><br><a href="https://github.com/gohugoio/hugo/security/advisories/GHSA-pmrv-x7gp-2rjw">GHSA-pmrv-x7gp-2rjw</a></sub>
+      <sub><br><a href="https://content.govdelivery.com/accounts/USDHSCISA/bulletins/42ce594">CISA Weekly Vulnerability Bulletin</a></sub>
   </td>
     <td align="center" valign="middle">
     <img src="https://readme-stars-live.picturesque-hare.workers.dev/cvss/8.6.svg" alt="CVSS 8.6">
@@ -72,6 +73,7 @@
   <td>
     <b><a href="https://github.com/istio/istio/security/advisories/GHSA-7vw6-2xxx-fch6">GHSA-7vw6-2xxx-fch6</a></b>
     <sub><br><a href="https://istio.io/latest/news/security/istio-security-2026-010">ISTIO-SECURITY-2026-010</a></sub>
+    <sub><br><a href="https://k8s-security.guru/cve/GHSA-7vw6-2xxx-fch6">K8s Security Guide Writeup</sub>
   </td>
   <td align="center" valign="middle">
     <img src="https://readme-stars-live.picturesque-hare.workers.dev/cvss/7.7.svg" alt="CVSS 7.7">
