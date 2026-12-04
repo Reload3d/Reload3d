@@ -198,6 +198,23 @@
 <!--WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-->
 <tr>
   <td valign="middle">
+    <a href="https://github.com/rclone/rclone"><img src="https://readme-stars-live.picturesque-hare.workers.dev/repo/rclone/rclone.svg?v=6" alt="GitHub stars" height="48"></a>
+  </td>
+  <td>
+    <b><a href="https://nvd.nist.gov/vuln/detail/cve-2026-134349">CVE-2026-134349</a></b>
+    <sub><br><a href="https://github.com/rclone/rclone/security/advisories/GHSA-f8p4-8g4j-q3m2">GHSA-f8p4-8g4j-q3m2</a></sub>
+  </td>
+  <td align="center" valign="middle">
+    <img src="https://readme-stars-live.picturesque-hare.workers.dev/cvss/6.8.svg" alt="CVSS 6.8">
+  </td>
+  <td align="center" valign="middle">
+    <img src="https://readme-stars-live.picturesque-hare.workers.dev/status/done.svg" alt="Done">
+  </td>
+  <td>Unauthenticated RC Memory Exhaustion</td>
+</tr>
+<!--WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-->
+<tr>
+  <td valign="middle">
     <a href="https://github.com/charmbracelet/bubbletea"><img src="https://readme-stars-live.picturesque-hare.workers.dev/repo/charmbracelet/bubbletea.svg?v=6" alt="GitHub stars" height="48"></a>
   </td>
   <td>
@@ -293,22 +310,6 @@
     <img src="https://readme-stars-live.picturesque-hare.workers.dev/status/done.svg" alt="Done">
   </td>
   <td>SCTP Decoder Crash</td>
-</tr>
-<!--WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-->
-<tr>
-  <td valign="middle">
-    <a href="https://github.com/rclone/rclone"><img src="https://readme-stars-live.picturesque-hare.workers.dev/repo/rclone/rclone.svg?v=6" alt="GitHub stars" height="48"></a>
-  </td>
-  <td>
-    <b><a href="https://github.com/rclone/rclone/security/advisories/GHSA-f8p4-8g4j-q3m2">GHSA-f8p4-8g4j-q3m2</a></b>
-  </td>
-  <td align="center" valign="middle">
-    <img src="https://readme-stars-live.picturesque-hare.workers.dev/cvss/5.5.svg" alt="CVSS 5.5">
-  </td>
-  <td align="center" valign="middle">
-    <img src="https://readme-stars-live.picturesque-hare.workers.dev/status/awaiting-cve.svg" alt="Awaiting CVE">
-  </td>
-  <td>Unauthenticated RC Memory Exhaustion</td>
 </tr>
 <!--WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-->
 <tr>
