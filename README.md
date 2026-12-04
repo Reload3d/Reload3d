@@ -71,6 +71,7 @@
   </td>
   <td>
     <b><a href="https://github.com/istio/istio/security/advisories/GHSA-7vw6-2xxx-fch6">GHSA-7vw6-2xxx-fch6</a></b>
+    <sub><br><a href="https://istio.io/latest/news/security/istio-security-2026-010">ISTIO-SECURITY-2026-010</a></sub>
   </td>
   <td align="center" valign="middle">
     <img src="https://readme-stars-live.picturesque-hare.workers.dev/cvss/7.7.svg" alt="CVSS 7.7">
