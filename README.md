@@ -71,7 +71,8 @@
     <a href="https://github.com/istio/istio"><img src="https://readme-stars-live.picturesque-hare.workers.dev/repo/istio/istio.svg?v=6" alt="GitHub stars" height="48"></a>
   </td>
   <td>
-    <b><a href="https://github.com/istio/istio/security/advisories/GHSA-7vw6-2xxx-fch6">GHSA-7vw6-2xxx-fch6</a></b>
+    <b><a href="https://nvd.nist.gov/vuln/detail/cve-2026-145370">CVE-2026-145370</a></b>
+    <sub><br><a href="https://github.com/istio/istio/security/advisories/GHSA-7vw6-2xxx-fch6">GHSA-7vw6-2xxx-fch6</a></sub>
     <sub><br><a href="https://istio.io/latest/news/security/istio-security-2026-010">ISTIO-SECURITY-2026-010</a></sub>
     <sub><br><a href="https://k8s-security.guru/cve/GHSA-7vw6-2xxx-fch6">K8s Security Guide Writeup</sub>
   </td>
@@ -79,7 +80,7 @@
     <img src="https://readme-stars-live.picturesque-hare.workers.dev/cvss/7.7.svg" alt="CVSS 7.7">
   </td>
   <td align="center" valign="middle">
-    <img src="https://readme-stars-live.picturesque-hare.workers.dev/status/awaiting-cve.svg" alt="Awaiting CVE">
+    <img src="https://readme-stars-live.picturesque-hare.workers.dev/status/done.svg" alt="Done">
   </td>
   <td>JWKS Memory Exhaustion</td>
 </tr>
