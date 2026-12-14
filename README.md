@@ -74,6 +74,8 @@
     <b><a href="https://nvd.nist.gov/vuln/detail/cve-2026-145370">CVE-2026-145370</a></b>
     <sub><br><a href="https://github.com/istio/istio/security/advisories/GHSA-7vw6-2xxx-fch6">GHSA-7vw6-2xxx-fch6</a></sub>
     <sub><br><a href="https://istio.io/latest/news/security/istio-security-2026-010">ISTIO-SECURITY-2026-010</a></sub>
+    <sub><br><a href="https://pkg.go.dev/vuln/GO-2026-7087">GO-2026-7087</a></sub>
+    <sub><br><a href="https://docs.cloud.google.com/service-mesh/docs/security-bulletins#gcp-2026-093">Google Cloud Security Bulletin GCP-2026-093</a></sub>
     <sub><br><a href="https://k8s-security.guru/cve/GHSA-7vw6-2xxx-fch6">K8s Security Guide Writeup</sub>
   </td>
   <td align="center" valign="middle">
@@ -198,6 +200,27 @@
     <img src="https://readme-stars-live.picturesque-hare.workers.dev/status/done.svg" alt="Done">
   </td>
   <td>CGI Path-Split Boundary Bypass</td>
+</tr>
+<!--WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-->
+<tr>
+  <td valign="middle">
+    <a href="https://github.com/VirusTotal/yara"><img src="https://readme-stars-live.picturesque-hare.workers.dev/repo/VirusTotal/yara.svg?v=6" alt="GitHub stars" height="48"></a>
+  </td>
+  <td>
+    <b><a href="https://nvd.nist.gov/vuln/detail/cve-2026-142639">CVE-2026-142639</a></b>
+    <sub><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-152219">EUVD-2026-152219</a></sub>
+    <sub><br><a href="https://msrc.microsoft.com/csaf/vex/2026/msrc_cve-2026-142639.json">Microsoft Security Response Center VEX record</a></sub>
+    <sub><br><a href="https://security-tracker.debian.org/tracker/CVE-2026-142639">Debian Security Tracker record</a></sub>
+    <sub><br><a href="https://access.redhat.com/security/cve/cve-2026-142639">RedHat Product Security record</a></sub>
+    <sub><br><a href="https://github.com/VirusTotal/yara/releases/tag/v4.6.0">Contributor to v4.6.0</a></sub>
+  </td>
+  <td align="center" valign="middle">
+    <img src="https://readme-stars-live.picturesque-hare.workers.dev/cvss/6.8.svg" alt="CVSS 6.8">
+  </td>
+  <td align="center" valign="middle">
+    <img src="https://readme-stars-live.picturesque-hare.workers.dev/status/done.svg" alt="Done">
+  </td>
+  <td>Stack Exhaustion</td>
 </tr>
 <!--WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-->
 <tr>
