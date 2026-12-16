@@ -76,7 +76,8 @@
     <sub><br><a href="https://istio.io/latest/news/security/istio-security-2026-010">ISTIO-SECURITY-2026-010</a></sub>
     <sub><br><a href="https://pkg.go.dev/vuln/GO-2026-7087">GO-2026-7087</a></sub>
     <sub><br><a href="https://docs.cloud.google.com/service-mesh/docs/security-bulletins#gcp-2026-093">Google Cloud Security Bulletin GCP-2026-093</a></sub>
-    <sub><br><a href="https://k8s-security.guru/cve/GHSA-7vw6-2xxx-fch6">K8s Security Guide Writeup</sub>
+    <sub><br><a href="https://www.tenable.com/plugins/container-security/401475">Tenable SCA Check #401475</a></sub>
+    <sub><br><a href="https://k8s-security.guru/cve/GHSA-7vw6-2xxx-fch6">K8s Security Guide Writeup</a></sub>
   </td>
   <td align="center" valign="middle">
     <img src="https://readme-stars-live.picturesque-hare.workers.dev/cvss/7.7.svg" alt="CVSS 7.7">
