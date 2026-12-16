@@ -375,6 +375,38 @@
 <!--WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-->
 <tr>
   <td valign="middle">
+    <a href="https://github.com/gofiber/fiber"><img src="https://readme-stars-live.picturesque-hare.workers.dev/repo/gofiber/fiber.svg?v=6" alt="GitHub stars" height="48"></a>
+  </td>
+  <td>
+    <b><a href="https://github.com/gofiber/fiber/security/advisories/GHSA-8x4w-6v29-6535">GHSA-8x4w-6v29-6535</a></b>
+  </td>
+  <td align="center" valign="middle">
+    <img src="https://readme-stars-live.picturesque-hare.workers.dev/cvss/5.3.svg" alt="CVSS 5.3">
+  </td>
+  <td align="center" valign="middle">
+    <img src="https://readme-stars-live.picturesque-hare.workers.dev/status/awaiting-cve.svg" alt="Awaiting CVE">
+  </td>
+  <td>Query Cache Poisoning</td>
+</tr>
+<!--WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-->
+<tr>
+  <td valign="middle">
+    <a href="https://github.com/gofiber/fiber"><img src="https://readme-stars-live.picturesque-hare.workers.dev/repo/gofiber/fiber.svg?v=6" alt="GitHub stars" height="48"></a>
+  </td>
+  <td>
+    <b><a href="https://github.com/gofiber/fiber/security/advisories/GHSA-c26c-xr52-p4hp">GHSA-c26c-xr52-p4hp</a></b>
+  </td>
+  <td align="center" valign="middle">
+    <img src="https://readme-stars-live.picturesque-hare.workers.dev/cvss/5.3.svg" alt="CVSS 5.3">
+  </td>
+  <td align="center" valign="middle">
+    <img src="https://readme-stars-live.picturesque-hare.workers.dev/status/awaiting-cve.svg" alt="Awaiting CVE">
+  </td>
+  <td>Timeout Response Leakage</td>
+</tr>
+<!--WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-WTF-->
+<tr>
+  <td valign="middle">
     <a href="https://github.com/schollz/croc"><img src="https://readme-stars-live.picturesque-hare.workers.dev/repo/schollz/croc.svg?v=6" alt="GitHub stars" height="48"></a>
   </td>
   <td>
