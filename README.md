@@ -210,6 +210,7 @@
   <td>
     <b><a href="https://nvd.nist.gov/vuln/detail/cve-2026-142639">CVE-2026-142639</a></b>
     <sub><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-152219">EUVD-2026-152219</a></sub>
+    <sub><br><a href="https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/142xxx/CVE-2026-142639.json">Google CNA: Finder credit</a></sub>
     <sub><br><a href="https://www.tenable.com/plugins/nessus/397904">Tenable Nessus #397904</a></sub>
     <sub><br><a href="https://www.rapid7.com/db/vulnerabilities/cve-2026-142639">Rapid7 CVE record</a></sub>
     <sub><br><a href="https://msrc.microsoft.com/csaf/vex/2026/msrc_cve-2026-142639.json">Microsoft Security Response Center VEX record</a></sub>
