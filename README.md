@@ -209,10 +209,12 @@
   <td>
     <b><a href="https://nvd.nist.gov/vuln/detail/cve-2026-142639">CVE-2026-142639</a></b>
     <sub><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-152219">EUVD-2026-152219</a></sub>
+    <sub><br><a href="https://www.tenable.com/plugins/nessus/397904">Tenable Nessus #397904</a></sub>
     <sub><br><a href="https://www.rapid7.com/db/vulnerabilities/cve-2026-142639">Rapid7 CVE record</a></sub>
     <sub><br><a href="https://msrc.microsoft.com/csaf/vex/2026/msrc_cve-2026-142639.json">Microsoft Security Response Center VEX record</a></sub>
     <sub><br><a href="https://security-tracker.debian.org/tracker/CVE-2026-142639">Debian Security Tracker record</a></sub>
     <sub><br><a href="https://access.redhat.com/security/cve/cve-2026-142639">RedHat Product Security record</a></sub>
+    <sub><br><a href="https://vip.tophant.com/detail/2130817344778407936">Tophant record</a></sub>
     <sub><br><a href="https://github.com/VirusTotal/yara/releases/tag/v4.6.0">Contributor to v4.6.0</a></sub>
   </td>
   <td align="center" valign="middle">
